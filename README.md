@@ -56,7 +56,6 @@ DIVIDE(
 )
 
 6. Dashboard Preview:
-Dashboard Screenshot:
 
 <img width="1311" height="742" alt="image" src="https://github.com/user-attachments/assets/cb38d562-ecd8-41bd-b42a-b4a476d620f3" />
 
