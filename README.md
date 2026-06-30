@@ -57,7 +57,8 @@ DIVIDE(
 
 6. Dashboard Preview:
 
-<img width="1311" height="742" alt="image" src="https://github.com/user-attachments/assets/cb38d562-ecd8-41bd-b42a-b4a476d620f3" />
+<img width="1302" height="732" alt="image" src="https://github.com/user-attachments/assets/414905dc-0201-4261-a0bf-e5aa7dd4603c" />
+
 
 
 
